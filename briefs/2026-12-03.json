@@ -1,0 +1,541 @@
+{
+  "date": "2026-12-03",
+  "generated_at_kst": "2026-12-03T06:51:40+09:00",
+  "mode": "new",
+  "headline": "엔비디아 청문회에 AI주 흔들려, 코스피 상승 탄력 시험대",
+  "mail_title": "엔비디아 청문회, 코스피 변수",
+  "kr": {
+    "preview": "어제는 코스피가 5,348.86으로 1.22% 올라 5거래일 연속 상승했고 코스닥은 732.20으로 0.07% 올랐습니다. 외국인은 코스피에서 9,570억원을 순매수했고 삼성전자와 SK하이닉스가 올랐습니다. 밤사이 미국장은 다우가 0.63% 올랐지만 S&P 500은 0.04%, 나스닥은 0.45% 하락했고 엔비디아는 청문회 후속 논란에 3.16% 내렸습니다. 오늘 한국장에서는 반도체와 전력기기 강세가 이어질지, 엔비디아 수출통제 불확실성과 미 10년물 5.076%가 상승 탄력을 누를지 확인합니다.",
+    "indices": [
+      {
+        "name": "코스피",
+        "value": "5,348.86",
+        "change_pct": "+1.22%",
+        "source_urls": [
+          "https://www.yna.co.kr/view/AKR20261202147300008?section=issue/index"
+        ]
+      },
+      {
+        "name": "코스닥",
+        "value": "732.20",
+        "change_pct": "+0.07%",
+        "source_urls": [
+          "https://www.yna.co.kr/view/AKR20261202147300008?section=issue/index"
+        ]
+      }
+    ],
+    "hot_stocks": [
+      {
+        "ticker": "000660",
+        "name": "SK하이닉스",
+        "change_pct": "+2.46%",
+        "reason": "간밤 미국 반도체주 강세와 외국인 순매수에 힘입어 129만1천원으로 올랐습니다.",
+        "source_url": "https://www.yna.co.kr/view/AKR20261202147300008?section=issue/index",
+        "source_urls": [
+          "https://www.yna.co.kr/view/AKR20261202147300008?section=issue/index",
+          "https://query2.finance.yahoo.com/v8/finance/chart/000660.KS?period1=1795996800&period2=1796256000&interval=1d&events=history"
+        ]
+      },
+      {
+        "ticker": "005930",
+        "name": "삼성전자",
+        "change_pct": "+1.19%",
+        "reason": "미국 반도체주 강세와 외국인 매수세가 이어지며 19만5천500원으로 상승했습니다.",
+        "source_url": "https://www.yna.co.kr/view/AKR20261202147300008?section=issue/index",
+        "source_urls": [
+          "https://www.yna.co.kr/view/AKR20261202147300008?section=issue/index",
+          "https://query2.finance.yahoo.com/v8/finance/chart/005930.KS?period1=1795996800&period2=1796256000&interval=1d&events=history"
+        ]
+      },
+      {
+        "ticker": "009150",
+        "name": "삼성전기",
+        "change_pct": "+5.74%",
+        "reason": "12월 2일 삼성전기는 5.74% 상승했습니다.",
+        "source_url": "https://www.yna.co.kr/view/AKR20261202147300008?section=issue/index",
+        "source_urls": [
+          "https://www.yna.co.kr/view/AKR20261202147300008?section=issue/index",
+          "https://query2.finance.yahoo.com/v8/finance/chart/009150.KS?period1=1795996800&period2=1796256000&interval=1d&events=history"
+        ]
+      },
+      {
+        "ticker": "010120",
+        "name": "LS ELECTRIC",
+        "change_pct": "+7.36%",
+        "reason": "미국 에너지 인프라 인허가 간소화 법안 기대와 AI 데이터센터 전력 수요가 전력기기주로 번졌습니다.",
+        "source_url": "https://www.hankyung.com/article/202612024299i",
+        "source_urls": [
+          "https://www.hankyung.com/article/202612024299i",
+          "https://query2.finance.yahoo.com/v8/finance/chart/010120.KS?period1=1795996800&period2=1796256000&interval=1d&events=history"
+        ]
+      },
+      {
+        "ticker": "006340",
+        "name": "대원전선",
+        "change_pct": "+29.95%",
+        "reason": "미국 에너지 인프라 인허가 간소화 법안과 국내 전선 업체의 대미 수주 기대가 겹치며 상한가로 마감했습니다.",
+        "source_url": "https://www.hankyung.com/article/202612024299i",
+        "source_urls": [
+          "https://www.hankyung.com/article/202612024299i",
+          "https://markets.hankyung.com/stock/006340",
+          "https://query2.finance.yahoo.com/v8/finance/chart/006340.KS?period1=1795996800&period2=1796256000&interval=1d&events=history"
+        ]
+      }
+    ]
+  },
+  "us": {
+    "recap": "12월 2일 미국 증시는 혼조였습니다. 다우는 51,257.32로 0.63% 상승했지만 S&P 500은 7,401.26으로 0.04%, 나스닥은 24,689.01로 0.45% 하락했습니다. AP는 엔비디아 하락이 S&P 500에 가장 큰 부담이 됐다고 전했고, 국채금리와 유가 상승도 위험자산을 눌렀습니다. 엔비디아는 청문회 후속 논란에 151.72달러로 3.16% 내렸고 브로드컴과 AMD도 약세였습니다.",
+    "indices": [
+      {
+        "name": "S&P 500",
+        "value": "7,401.26",
+        "change_pct": "-0.04%",
+        "source_urls": [
+          "https://apnews.com/article/wall-street-stocks-dow-nasdaq-c1173ba9d2de1ad739902e9b68c62b5e",
+          "https://query2.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1795996800&period2=1796256000&interval=1d&events=history"
+        ]
+      },
+      {
+        "name": "나스닥",
+        "value": "24,689.01",
+        "change_pct": "-0.45%",
+        "source_urls": [
+          "https://apnews.com/article/wall-street-stocks-dow-nasdaq-c1173ba9d2de1ad739902e9b68c62b5e",
+          "https://query2.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1795996800&period2=1796256000&interval=1d&events=history"
+        ]
+      },
+      {
+        "name": "다우",
+        "value": "51,257.32",
+        "change_pct": "+0.63%",
+        "source_urls": [
+          "https://apnews.com/article/wall-street-stocks-dow-nasdaq-c1173ba9d2de1ad739902e9b68c62b5e",
+          "https://query2.finance.yahoo.com/v8/finance/chart/%5EDJI?period1=1795996800&period2=1796256000&interval=1d&events=history"
+        ]
+      }
+    ],
+    "notable": [
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA",
+        "change_pct": "-3.16%",
+        "reason": "젠슨 황 청문회 이후 중국 우회 반출 관련 불확실성이 다시 부각되며 151.72달러로 하락했습니다.",
+        "source_url": "https://www.yna.co.kr/view/AKR20261203000600009",
+        "source_urls": [
+          "https://www.yna.co.kr/view/AKR20261203000600009",
+          "https://apnews.com/article/wall-street-stocks-dow-nasdaq-c1173ba9d2de1ad739902e9b68c62b5e",
+          "https://query2.finance.yahoo.com/v8/finance/chart/NVDA?period1=1795996800&period2=1796256000&interval=1d&events=history"
+        ]
+      },
+      {
+        "ticker": "AVGO",
+        "name": "Broadcom",
+        "change_pct": "-0.44%",
+        "reason": "AI와 반도체주 전반의 매도세에 동반 약세를 보였습니다.",
+        "source_url": "https://www.yna.co.kr/view/AKR20261203000600009",
+        "source_urls": [
+          "https://www.yna.co.kr/view/AKR20261203000600009",
+          "https://query2.finance.yahoo.com/v8/finance/chart/AVGO?period1=1795996800&period2=1796256000&interval=1d&events=history"
+        ]
+      },
+      {
+        "ticker": "AMD",
+        "name": "Advanced Micro Devices",
+        "change_pct": "-1.28%",
+        "reason": "AI 반도체 투자심리가 식으며 457.75달러로 하락했습니다.",
+        "source_url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-c1173ba9d2de1ad739902e9b68c62b5e",
+        "source_urls": [
+          "https://apnews.com/article/wall-street-stocks-dow-nasdaq-c1173ba9d2de1ad739902e9b68c62b5e",
+          "https://query2.finance.yahoo.com/v8/finance/chart/AMD?period1=1795996800&period2=1796256000&interval=1d&events=history"
+        ]
+      }
+    ]
+  },
+  "sectors": {
+    "kr": [
+      {
+        "name": "반도체",
+        "change_pct": "+1.83%",
+        "note": "2026-12-02 삼성전자와 SK하이닉스 산술평균, 대표종목 기준, 두 종목 종가 기준",
+        "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/005930.KS?period1=1795996800&period2=1796256000&interval=1d&events=history"
+      },
+      {
+        "name": "IT/기술",
+        "change_pct": "+0.34%",
+        "note": "2026-12-02 KRX IT 서비스 업종지수, 매경 원자료 마감 시각 15:33 KST",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "통신",
+        "change_pct": "+2.41%",
+        "note": "2026-12-02 KRX 통신업 업종지수, 매경 원자료 마감 시각 15:33 KST",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "바이오/제약",
+        "change_pct": "+0.15%",
+        "note": "2026-12-02 KRX 의약품 업종지수, 매경 원자료 마감 시각 15:33 KST",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "금융",
+        "change_pct": "+0.95%",
+        "note": "2026-12-02 KRX 금융업 업종지수, 매경 원자료 마감 시각 15:33 KST",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "유통/소비재",
+        "change_pct": "+0.92%",
+        "note": "2026-12-02 KRX 유통업 업종지수, 매경 원자료 마감 시각 15:33 KST",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "자동차",
+        "change_pct": "-0.47%",
+        "note": "2026-12-02 KRX 운수장비 업종지수, 매경 원자료 마감 시각 15:33 KST",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "2차전지",
+        "change_pct": "-1.43%",
+        "note": "2026-12-02 LG에너지솔루션과 에코프로비엠 산술평균, 대표종목 기준, 두 종목 종가 기준",
+        "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/373220.KS?period1=1795996800&period2=1796256000&interval=1d&events=history"
+      },
+      {
+        "name": "조선/방산",
+        "change_pct": "+1.03%",
+        "note": "2026-12-02 KRX 기계 업종지수를 조선과 방산 대체 기준으로 사용, 매경 원자료 마감 시각 15:33 KST",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "건설",
+        "change_pct": "+0.55%",
+        "note": "2026-12-02 KRX 건설업 업종지수, 매경 원자료 마감 시각 15:33 KST",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "화학/소재",
+        "change_pct": "-0.12%",
+        "note": "2026-12-02 KRX 화학 업종지수, 매경 원자료 마감 시각 15:33 KST",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "철강/금속",
+        "change_pct": "-0.10%",
+        "note": "2026-12-02 KRX 철강및금속 업종지수, 매경 원자료 마감 시각 15:33 KST",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "인터넷/게임",
+        "change_pct": "+0.10%",
+        "note": "2026-12-02 KRX 서비스업 업종지수, 매경 원자료 마감 시각 15:33 KST",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "엔터/미디어",
+        "change_pct": "-0.15%",
+        "note": "2026-12-02 KRX 오락문화 업종지수, 매경 원자료 마감 시각 15:33 KST",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      }
+    ],
+    "us": [
+      {
+        "name": "반도체",
+        "change_pct": "-2.55%",
+        "note": "2026-12-02 SOXX 일간 종가 기준",
+        "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/SOXX?period1=1795996800&period2=1796256000&interval=1d&events=history"
+      },
+      {
+        "name": "기술(빅테크)",
+        "change_pct": "-0.89%",
+        "note": "2026-12-02 XLK 일간 종가 기준",
+        "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/XLK?period1=1795996800&period2=1796256000&interval=1d&events=history"
+      },
+      {
+        "name": "통신서비스",
+        "change_pct": "-0.29%",
+        "note": "2026-12-02 XLC 일간 종가 기준",
+        "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/XLC?period1=1795996800&period2=1796256000&interval=1d&events=history"
+      },
+      {
+        "name": "헬스케어",
+        "change_pct": "+1.69%",
+        "note": "2026-12-02 XLV 일간 종가 기준",
+        "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/XLV?period1=1795996800&period2=1796256000&interval=1d&events=history"
+      },
+      {
+        "name": "금융",
+        "change_pct": "+0.65%",
+        "note": "2026-12-02 XLF 일간 종가 기준",
+        "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/XLF?period1=1795996800&period2=1796256000&interval=1d&events=history"
+      },
+      {
+        "name": "경기소비재",
+        "change_pct": "-0.04%",
+        "note": "2026-12-02 XLY 일간 종가 기준",
+        "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/XLY?period1=1795996800&period2=1796256000&interval=1d&events=history"
+      },
+      {
+        "name": "필수소비재",
+        "change_pct": "+1.27%",
+        "note": "2026-12-02 XLP 일간 종가 기준",
+        "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/XLP?period1=1795996800&period2=1796256000&interval=1d&events=history"
+      },
+      {
+        "name": "산업재",
+        "change_pct": "+0.51%",
+        "note": "2026-12-02 XLI 일간 종가 기준",
+        "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/XLI?period1=1795996800&period2=1796256000&interval=1d&events=history"
+      },
+      {
+        "name": "소재",
+        "change_pct": "-0.27%",
+        "note": "2026-12-02 XLB 일간 종가 기준",
+        "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/XLB?period1=1795996800&period2=1796256000&interval=1d&events=history"
+      },
+      {
+        "name": "에너지",
+        "change_pct": "+0.87%",
+        "note": "2026-12-02 XLE 일간 종가 기준",
+        "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/XLE?period1=1795996800&period2=1796256000&interval=1d&events=history"
+      },
+      {
+        "name": "유틸리티",
+        "change_pct": "+1.39%",
+        "note": "2026-12-02 XLU 일간 종가 기준",
+        "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/XLU?period1=1795996800&period2=1796256000&interval=1d&events=history"
+      },
+      {
+        "name": "부동산",
+        "change_pct": "+0.53%",
+        "note": "2026-12-02 XLRE 일간 종가 기준",
+        "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/XLRE?period1=1795996800&period2=1796256000&interval=1d&events=history"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "name": "원/달러",
+      "value": "1,325.29원",
+      "change_pct": "-0.23%",
+      "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=5m&events=history",
+      "note": "2026-12-03 06:48 KST 조회, Yahoo Finance 현재값, 전일 종가 1,328.38원 대비, 진행값으로 확정 종가 아님"
+    },
+    {
+      "name": "달러인덱스",
+      "value": "104.847",
+      "change_pct": "+0.12%",
+      "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1d&interval=5m&events=history",
+      "note": "2026-12-03 06:48 KST 조회, Yahoo Finance 현재값, 전일 종가 104.721 대비, 진행값으로 확정 종가 아님"
+    },
+    {
+      "name": "금",
+      "value": "$3,686.80",
+      "change_pct": "+1.63%",
+      "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/GC%3DF?range=1d&interval=5m&events=history",
+      "note": "2026-12-03 06:48 KST 조회, Yahoo Finance 현재값, 전일 종가 3,627.70달러 대비, 진행값으로 확정 종가 아님"
+    },
+    {
+      "name": "WTI",
+      "value": "$87.49",
+      "change_pct": "+1.25%",
+      "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/CL%3DF?range=1d&interval=5m&events=history",
+      "note": "2026-12-03 06:48 KST 조회, Yahoo Finance 현재값, 전일 종가 86.41달러 대비, 진행값으로 확정 종가 아님"
+    },
+    {
+      "name": "비트코인",
+      "value": "$59,037.84",
+      "change_pct": "-1.00%",
+      "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/BTC-USD?range=1d&interval=5m&events=history",
+      "note": "2026-12-03 06:48 KST 조회, Yahoo Finance 현재값 59,037.84달러와 previousClose 59,632.45달러 대비 계산값 -1.00%, 진행값으로 확정 일간 종가 아님"
+    },
+    {
+      "name": "이더리움",
+      "value": "$1,653.09",
+      "change_pct": "-0.54%",
+      "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/ETH-USD?range=1d&interval=5m&events=history",
+      "note": "2026-12-03 06:48 KST 조회, Yahoo Finance 현재값 1,653.09달러와 previousClose 1,661.9844달러 대비 계산값 -0.54%, 진행값으로 확정 일간 종가 아님"
+    },
+    {
+      "name": "미 10년물",
+      "value": "5.076%",
+      "change_pct": "+2.2bp",
+      "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/%5ETNX?range=1d&interval=5m&events=history",
+      "note": "2026-12-03 06:48 KST 조회, 전일 종가 5.054% 대비 2.2bp 높음, 진행값으로 확정 종가 아님"
+    }
+  ],
+  "macro": {
+    "rates_fx_commodities": "원/달러 1,325.29원, 달러인덱스 104.847, 금 3,686.80달러, WTI 87.49달러, 비트코인 59,037.84달러, 이더리움 1,653.09달러, 미 10년물 5.076%입니다. 모든 해외 자산은 2026-12-03 06:48 KST 조회값이며, 원/달러와 달러인덱스, 금, WTI는 전일 종가 대비, 코인값은 Yahoo Finance previousClose 대비 계산값입니다.",
+    "notes": "미 10년물은 2026-12-02 전일 종가 5.054% 대비 2.2bp 높습니다. 엔비디아 청문회 후속 발언과 수출통제 불확실성, 높은 유가와 다음 주 연준 인상 기대가 한국장 반도체와 성장주 변동성 요인입니다."
+  },
+  "top_themes": [
+    {
+      "theme": "AI 자본지출 논쟁",
+      "summary": "엔비디아 청문회와 중국 우회 반출 논란이 AI 칩 수출통제와 데이터센터 투자 회수 논쟁을 다시 키웠습니다.",
+      "tickers": [
+        "NVDA",
+        "000660",
+        "005930"
+      ],
+      "source_url": "https://www.yna.co.kr/view/AKR20261203000600009"
+    },
+    {
+      "theme": "메모리 사이클",
+      "summary": "미국 반도체주 강세로 12월 2일 삼성전자와 SK하이닉스가 올랐지만, 밤사이 엔비디아 하락이 오늘 위험선호를 시험합니다.",
+      "tickers": [
+        "005930",
+        "000660",
+        "009150"
+      ],
+      "source_url": "https://www.yna.co.kr/view/AKR20261202147300008?section=issue/index"
+    },
+    {
+      "theme": "AI 데이터센터 전력",
+      "summary": "미국 에너지 인프라 인허가 간소화 법안 기대가 대원전선과 LS ELECTRIC 등 전력기기주로 번졌습니다.",
+      "tickers": [
+        "006340",
+        "010120"
+      ],
+      "source_url": "https://www.hankyung.com/article/202612024299i"
+    },
+    {
+      "theme": "연준 통화정책",
+      "summary": "미 10년물은 5.076%로 전일 종가보다 2.2bp 높고, 시장은 다음 주 정책금리 인상 가능성을 반영하고 있습니다.",
+      "tickers": [
+        "^TNX",
+        "NVDA"
+      ],
+      "source_url": "https://www.yna.co.kr/view/AKR20261203000600009"
+    }
+  ],
+  "watchlist": [
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "market": "US",
+      "news": "12월 2일 정규장에서 151.72달러, -3.16%, 청문회 후속 논란으로 AI 반도체 변동성이 커졌습니다.",
+      "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/NVDA?period1=1795996800&period2=1796256000&interval=1d&events=history"
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "market": "US",
+      "news": "12월 2일 정규장에서 350.95달러, -0.07%, 시장 약세 속 보합권이었습니다.",
+      "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/AAPL?period1=1795996800&period2=1796256000&interval=1d&events=history"
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "market": "US",
+      "news": "12월 2일 정규장에서 476.54달러, +0.23%, 기술주 약세 속 소폭 상승했습니다.",
+      "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/MSFT?period1=1795996800&period2=1796256000&interval=1d&events=history"
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "market": "US",
+      "news": "12월 2일 정규장에서 424.59달러, +0.03%, 보합권이었습니다.",
+      "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/TSLA?period1=1795996800&period2=1796256000&interval=1d&events=history"
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Palantir",
+      "market": "US",
+      "news": "12월 2일 정규장에서 183.84달러, +1.82%, 대형 기술주 중 상대적으로 강했습니다.",
+      "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/PLTR?period1=1795996800&period2=1796256000&interval=1d&events=history"
+    },
+    {
+      "ticker": "005930",
+      "name": "삼성전자",
+      "market": "KR",
+      "news": "12월 2일 19만5천500원, +1.19%, 미국 반도체주 강세와 외국인 매수세가 이어졌습니다.",
+      "source_url": "https://www.yna.co.kr/view/AKR20261202147300008?section=issue/index"
+    },
+    {
+      "ticker": "000660",
+      "name": "SK하이닉스",
+      "market": "KR",
+      "news": "12월 2일 129만1천원, +2.46%, 메모리주 강세와 외국인 순매수가 반영됐습니다.",
+      "source_url": "https://www.yna.co.kr/view/AKR20261202147300008?section=issue/index"
+    },
+    {
+      "ticker": "373220",
+      "name": "LG에너지솔루션",
+      "market": "KR",
+      "news": "12월 2일 31만9천500원, -0.93%, 2차전지 대형주가 시장 대비 약했습니다.",
+      "source_url": "https://www.yna.co.kr/view/AKR20261202147300008?section=issue/index"
+    },
+    {
+      "ticker": "005380",
+      "name": "현대차",
+      "market": "KR",
+      "news": "12월 2일 27만3천500원, -2.32%, 운수장비 업종 약세와 함께 내렸습니다.",
+      "source_url": "https://www.yna.co.kr/view/AKR20261202147300008?section=issue/index"
+    }
+  ],
+  "spotlight": [
+    {
+      "ticker": "000660",
+      "name": "SK하이닉스",
+      "market": "KR",
+      "thesis": "12월 2일 삼성전자보다 큰 폭으로 오른 메모리 대형주이며, 미국 반도체주 흐름과 외국인 수급을 동시에 확인할 수 있는 종목입니다.",
+      "catalysts": [
+        "엔비디아 청문회 후속 발언과 수출통제 방향",
+        "미국 메모리주와 필라델피아 반도체지수 흐름"
+      ],
+      "levels_watched": {
+        "support": "1,275,000원, 12월 2일 장중 저가",
+        "resistance": "1,332,000원, 12월 2일 장중 고가",
+        "analyst_target_cited": "증권사와 날짜가 확인된 목표가는 이번 브리핑에서 인용하지 않음"
+      },
+      "risk": "엔비디아 청문회에서 수출통제 강화가 재부각되면 메모리와 AI 공급망 주가가 함께 흔들릴 수 있습니다.",
+      "sources": [
+        "https://www.yna.co.kr/view/AKR20261202147300008?section=issue/index",
+        "https://query2.finance.yahoo.com/v8/finance/chart/000660.KS?period1=1795996800&period2=1796256000&interval=1d&events=history"
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "market": "US",
+      "thesis": "12월 2일 종가가 151.72달러로 3.16% 하락했고, 청문회 이후 중국 우회 반출 관련 불확실성이 AI 투자심리의 단기 변수가 됐습니다.",
+      "catalysts": [
+        "청문회 후속 설명과 수출통제 관련 추가 발언",
+        "AI 데이터센터 투자와 반도체 업종 위험선호 회복 여부"
+      ],
+      "levels_watched": {
+        "support": "$149.22, 12월 2일 장중 저가",
+        "resistance": "$156.67, 12월 1일 종가",
+        "analyst_target_cited": "증권사와 날짜가 확인된 목표가는 이번 브리핑에서 인용하지 않음"
+      },
+      "risk": "수출통제 조사와 규제 강화가 이어지면 실적 전망과 별개로 밸류에이션 변동성이 커질 수 있습니다.",
+      "sources": [
+        "https://www.yna.co.kr/view/AKR20261203000600009",
+        "https://apnews.com/article/wall-street-stocks-dow-nasdaq-c1173ba9d2de1ad739902e9b68c62b5e",
+        "https://query2.finance.yahoo.com/v8/finance/chart/NVDA?period1=1795996800&period2=1796256000&interval=1d&events=history"
+      ]
+    },
+    {
+      "ticker": "006340",
+      "name": "대원전선",
+      "market": "KR",
+      "thesis": "미국 에너지 인프라 인허가 간소화 법안 기대와 대미 전선 수주 기대가 겹치며 12월 2일 11,020원, 29.95% 상한가로 마감했습니다.",
+      "catalysts": [
+        "미국 에너지 인프라 법안의 후속 절차",
+        "전력망과 AI 데이터센터 관련 실제 수주 확인"
+      ],
+      "levels_watched": {
+        "support": "8,810원, 12월 2일 장중 저가",
+        "resistance": "11,020원, 12월 2일 장중 고가 겸 상한가",
+        "analyst_target_cited": "컨센서스가 확인되지 않아 증권사 목표가는 인용하지 않음"
+      },
+      "risk": "법안 기대가 실제 수주와 실적 성장으로 이어지는지 확인되기 전에는 상한가 이후 차익실현과 급격한 변동성을 경계해야 합니다.",
+      "sources": [
+        "https://www.hankyung.com/article/202612024299i",
+        "https://markets.hankyung.com/stock/006340",
+        "https://query2.finance.yahoo.com/v8/finance/chart/006340.KS?period1=1795996800&period2=1796256000&interval=1d&events=history"
+      ]
+    }
+  ],
+  "disclaimer": "⚠️ 본 브리핑은 공개된 뉴스와 시장 데이터를 정리한 정보 제공용 자료이며, 투자 권유나 특정 종목 매수와 매도 추천이 아닙니다. 모든 투자 판단과 책임은 본인에게 있습니다. 인용된 목표가와 전망은 각 출처의 의견입니다."
+}
