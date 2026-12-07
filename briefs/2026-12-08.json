@@ -1,0 +1,538 @@
+{
+  "date": "2026-12-08",
+  "generated_at_kst": "2026-12-08T06:46:41+09:00",
+  "mode": "new",
+  "headline": "AI 반도체와 테슬라 동반 조정, 오늘 코스피는 외국인 수급 확인",
+  "mail_title": "엔비디아 5.7% 급락 뒤, 코스피는",
+  "kr": {
+    "preview": "어제는 12월 7일 코스피가 5,223.94로 0.34%, 코스닥이 707.27로 0.58% 내렸습니다. 코스피는 1.90% 상승 출발했지만 외국인 매도로 상승분을 반납했고, 삼성전자와 SK하이닉스가 하락했습니다. 밤사이 미국장은 AI주와 테슬라가 밀리며 S&P 500이 1.02%, 나스닥이 1.49%, 다우가 0.67% 하락했습니다. 오늘은 엔비디아 분기보고서 제출 지연과 AI 투자 수익성 우려가 국내 반도체에 미칠 영향, LG에너지솔루션의 사이버 공격 뒤 생산 재개 상황, 외국인 수급을 확인할 구간입니다.",
+    "indices": [
+      {
+        "name": "코스피",
+        "value": "5,223.94",
+        "change_pct": "-0.34%",
+        "source_urls": [
+          "https://www.yna.co.kr/view/AKR20261207119300008"
+        ]
+      },
+      {
+        "name": "코스닥",
+        "value": "707.27",
+        "change_pct": "-0.58%",
+        "source_urls": [
+          "https://www.yna.co.kr/view/AKR20261207119300008"
+        ]
+      }
+    ],
+    "hot_stocks": [
+      {
+        "ticker": "053300",
+        "name": "한국정보인증",
+        "change_pct": "+29.93%",
+        "reason": "12월 7일 10,940원으로 가격제한폭까지 올랐습니다. 연이은 해킹 사고와 AI 시대의 암호체계 전환 우려가 보안과 인증주 매수 배경으로 거론됐습니다.",
+        "source_url": "https://markets.hankyung.com/stock/053300",
+        "source_urls": [
+          "https://markets.hankyung.com/stock/053300",
+          "https://query2.finance.yahoo.com/v8/finance/chart/053300.KQ?period1=1796342400&period2=1796688000&interval=1d&events=history&includePrePost=false"
+        ]
+      },
+      {
+        "ticker": "018260",
+        "name": "삼성에스디에스",
+        "change_pct": "+10.08%",
+        "reason": "AI 기술 발전으로 기존 암호체계의 취약성이 부각되며 양자내성암호 전환 수요가 커질 것이라는 기대가 주가를 끌어올렸습니다.",
+        "source_url": "https://www.hankyung.com/article/202612074353i",
+        "source_urls": [
+          "https://www.hankyung.com/article/202612074353i",
+          "https://query2.finance.yahoo.com/v8/finance/chart/018260.KS?period1=1796342400&period2=1796688000&interval=1d&events=history&includePrePost=false"
+        ]
+      },
+      {
+        "ticker": "373220",
+        "name": "LG에너지솔루션",
+        "change_pct": "-2.74%",
+        "reason": "외부 사이버 공격으로 글로벌 생산시설을 선제적으로 멈춘 뒤 15곳 가운데 10곳이 시스템 점검을 마치고 생산을 재개했다는 소식이 나왔지만, 전체 정상화 시점과 영향은 아직 확인 대상입니다.",
+        "source_url": "https://apnews.com/article/korea-lg-battery-cyberattack-hack-ec86433b2652a0286e93b670fc0fda2b",
+        "source_urls": [
+          "https://apnews.com/article/korea-lg-battery-cyberattack-hack-ec86433b2652a0286e93b670fc0fda2b",
+          "https://query2.finance.yahoo.com/v8/finance/chart/373220.KS?period1=1796342400&period2=1796688000&interval=1d&events=history&includePrePost=false"
+        ]
+      },
+      {
+        "ticker": "000660",
+        "name": "SK하이닉스",
+        "change_pct": "-1.52%",
+        "reason": "AI 투자 불확실성과 엔비디아 보고서 제출 지연이 반도체 심리를 눌렀고, 장 초반 반등을 반납하며 하락 마감했습니다.",
+        "source_url": "https://pulse.mk.co.kr/news/all/12227616",
+        "source_urls": [
+          "https://pulse.mk.co.kr/news/all/12227616",
+          "https://query2.finance.yahoo.com/v8/finance/chart/000660.KS?period1=1796342400&period2=1796688000&interval=1d&events=history&includePrePost=false"
+        ]
+      },
+      {
+        "ticker": "005930",
+        "name": "삼성전자",
+        "change_pct": "-1.75%",
+        "reason": "AI 투자 수익성 우려와 외국인 매도가 겹치며 반도체 대형주가 약세를 보였습니다.",
+        "source_url": "https://pulse.mk.co.kr/news/all/12227616",
+        "source_urls": [
+          "https://pulse.mk.co.kr/news/all/12227616",
+          "https://query2.finance.yahoo.com/v8/finance/chart/005930.KS?period1=1796342400&period2=1796688000&interval=1d&events=history&includePrePost=false"
+        ]
+      }
+    ]
+  },
+  "us": {
+    "recap": "12월 7일 미국장은 AI주와 테슬라가 지수를 끌어내리며 하락했습니다. S&P 500은 7,222.54로 1.02%, 나스닥은 23,826.04로 1.49%, 다우는 50,420.61로 0.67% 내렸습니다. 엔비디아는 분기보고서 제출 지연 뒤 5.72% 하락했고, 테슬라는 스페이스X와의 합병 협상 종료 소식에 10.36% 밀렸습니다. 연준 회의와 물가 지표를 앞둔 금리 경계도 남아 있습니다.",
+    "indices": [
+      {
+        "name": "S&P 500",
+        "value": "7,222.54",
+        "change_pct": "-1.02%",
+        "source_urls": [
+          "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
+          "https://query2.finance.yahoo.com/v8/finance/chart/%5EGSPC?period1=1796342400&period2=1796688000&interval=1d&events=history&includePrePost=false"
+        ]
+      },
+      {
+        "name": "나스닥",
+        "value": "23,826.04",
+        "change_pct": "-1.49%",
+        "source_urls": [
+          "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
+          "https://query2.finance.yahoo.com/v8/finance/chart/%5EIXIC?period1=1796342400&period2=1796688000&interval=1d&events=history&includePrePost=false"
+        ]
+      },
+      {
+        "name": "다우",
+        "value": "50,420.61",
+        "change_pct": "-0.67%",
+        "source_urls": [
+          "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
+          "https://query2.finance.yahoo.com/v8/finance/chart/%5EDJI?period1=1796342400&period2=1796688000&interval=1d&events=history&includePrePost=false"
+        ]
+      }
+    ],
+    "notable": [
+      {
+        "ticker": "NVDA",
+        "name": "엔비디아",
+        "change_pct": "-5.72%",
+        "reason": "분기보고서 제출 지연과 AI 투자 수익성에 대한 경계가 겹치며 130.87달러로 하락했습니다.",
+        "source_url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
+        "source_urls": [
+          "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
+          "https://query2.finance.yahoo.com/v8/finance/chart/NVDA?period1=1796342400&period2=1796688000&interval=1d&events=history&includePrePost=false"
+        ]
+      },
+      {
+        "ticker": "TSLA",
+        "name": "테슬라",
+        "change_pct": "-10.36%",
+        "reason": "테슬라와 스페이스X가 합병 협상을 끝냈다는 소식에 주가가 368.12달러로 급락했습니다.",
+        "source_url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
+        "source_urls": [
+          "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
+          "https://query2.finance.yahoo.com/v8/finance/chart/TSLA?period1=1796342400&period2=1796688000&interval=1d&events=history&includePrePost=false"
+        ]
+      },
+      {
+        "ticker": "MU",
+        "name": "마이크론",
+        "change_pct": "-6.73%",
+        "reason": "AI 관련 투자 회수 가능성에 대한 우려가 반도체 전반으로 번지며 678.12달러로 하락했습니다.",
+        "source_url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
+        "source_urls": [
+          "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
+          "https://query2.finance.yahoo.com/v8/finance/chart/MU?period1=1796342400&period2=1796688000&interval=1d&events=history&includePrePost=false"
+        ]
+      }
+    ]
+  },
+  "sectors": {
+    "kr": [
+      {
+        "name": "반도체",
+        "change_pct": "-1.64%",
+        "note": "2026-12-07 대표종목 평균, 삼성전자와 SK하이닉스 종가 등락률",
+        "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/005930.KS?period1=1796342400&period2=1796688000&interval=1d&events=history&includePrePost=false"
+      },
+      {
+        "name": "IT/기술",
+        "change_pct": "+2.32%",
+        "note": "2026-12-07 KRX 업종지수, IT 서비스 기준, 매경 원자료 15시32분 KST",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "통신",
+        "change_pct": "+3.00%",
+        "note": "2026-12-07 KRX 업종지수, 통신업 기준, 매경 원자료 15시32분 KST",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "바이오/제약",
+        "change_pct": "+1.10%",
+        "note": "2026-12-07 KRX 업종지수, 의약품 기준, 매경 원자료 15시32분 KST",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "금융",
+        "change_pct": "+0.77%",
+        "note": "2026-12-07 KRX 업종지수, 금융업 기준, 매경 원자료 15시32분 KST",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "유통/소비재",
+        "change_pct": "+2.80%",
+        "note": "2026-12-07 KRX 업종지수, 유통업 기준, 매경 원자료 15시32분 KST",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "자동차",
+        "change_pct": "-0.03%",
+        "note": "2026-12-07 KRX 업종지수, 운수장비 기준, 매경 원자료 15시32분 KST",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "2차전지",
+        "change_pct": "-2.49%",
+        "note": "2026-12-07 대표종목 평균, LG에너지솔루션과 에코프로비엠 종가 등락률",
+        "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/373220.KS?period1=1796342400&period2=1796688000&interval=1d&events=history&includePrePost=false"
+      },
+      {
+        "name": "조선/방산",
+        "change_pct": "-0.02%",
+        "note": "2026-12-07 KRX 업종지수, 기계 기준으로 대체, 매경 원자료 15시32분 KST",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "건설",
+        "change_pct": "+1.92%",
+        "note": "2026-12-07 KRX 업종지수, 건설업 기준, 매경 원자료 15시32분 KST",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "화학/소재",
+        "change_pct": "+1.47%",
+        "note": "2026-12-07 KRX 업종지수, 화학 기준, 매경 원자료 15시32분 KST",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "철강/금속",
+        "change_pct": "+4.16%",
+        "note": "2026-12-07 KRX 업종지수, 철강및금속 기준, 매경 원자료 15시32분 KST",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "인터넷/게임",
+        "change_pct": "+2.28%",
+        "note": "2026-12-07 KRX 업종지수, 서비스업 기준, 매경 원자료 15시32분 KST",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "엔터/미디어",
+        "change_pct": "-0.25%",
+        "note": "2026-12-07 KRX 업종지수, 오락 문화 기준, 매경 원자료 15시32분 KST",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      }
+    ],
+    "us": [
+      {
+        "name": "반도체",
+        "change_pct": "-4.17%",
+        "note": "2026-12-07 SOXX 정규장 일봉 종가 기준",
+        "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/SOXX?period1=1796342400&period2=1796688000&interval=1d&events=history&includePrePost=false"
+      },
+      {
+        "name": "기술(빅테크)",
+        "change_pct": "-2.23%",
+        "note": "2026-12-07 XLK 정규장 일봉 종가 기준",
+        "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/XLK?period1=1796342400&period2=1796688000&interval=1d&events=history&includePrePost=false"
+      },
+      {
+        "name": "통신서비스",
+        "change_pct": "+1.74%",
+        "note": "2026-12-07 XLC 정규장 일봉 종가 기준",
+        "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/XLC?period1=1796342400&period2=1796688000&interval=1d&events=history&includePrePost=false"
+      },
+      {
+        "name": "헬스케어",
+        "change_pct": "-0.02%",
+        "note": "2026-12-07 XLV 정규장 일봉 종가 기준",
+        "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/XLV?period1=1796342400&period2=1796688000&interval=1d&events=history&includePrePost=false"
+      },
+      {
+        "name": "금융",
+        "change_pct": "-0.35%",
+        "note": "2026-12-07 XLF 정규장 일봉 종가 기준",
+        "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/XLF?period1=1796342400&period2=1796688000&interval=1d&events=history&includePrePost=false"
+      },
+      {
+        "name": "경기소비재",
+        "change_pct": "-2.18%",
+        "note": "2026-12-07 XLY 정규장 일봉 종가 기준",
+        "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/XLY?period1=1796342400&period2=1796688000&interval=1d&events=history&includePrePost=false"
+      },
+      {
+        "name": "필수소비재",
+        "change_pct": "-0.18%",
+        "note": "2026-12-07 XLP 정규장 일봉 종가 기준",
+        "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/XLP?period1=1796342400&period2=1796688000&interval=1d&events=history&includePrePost=false"
+      },
+      {
+        "name": "산업재",
+        "change_pct": "-2.19%",
+        "note": "2026-12-07 XLI 정규장 일봉 종가 기준",
+        "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/XLI?period1=1796342400&period2=1796688000&interval=1d&events=history&includePrePost=false"
+      },
+      {
+        "name": "소재",
+        "change_pct": "-1.65%",
+        "note": "2026-12-07 XLB 정규장 일봉 종가 기준",
+        "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/XLB?period1=1796342400&period2=1796688000&interval=1d&events=history&includePrePost=false"
+      },
+      {
+        "name": "에너지",
+        "change_pct": "-0.67%",
+        "note": "2026-12-07 XLE 정규장 일봉 종가 기준",
+        "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/XLE?period1=1796342400&period2=1796688000&interval=1d&events=history&includePrePost=false"
+      },
+      {
+        "name": "유틸리티",
+        "change_pct": "-0.56%",
+        "note": "2026-12-07 XLU 정규장 일봉 종가 기준",
+        "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/XLU?period1=1796342400&period2=1796688000&interval=1d&events=history&includePrePost=false"
+      },
+      {
+        "name": "부동산",
+        "change_pct": "-0.38%",
+        "note": "2026-12-07 XLRE 정규장 일봉 종가 기준",
+        "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/XLRE?period1=1796342400&period2=1796688000&interval=1d&events=history&includePrePost=false"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "name": "원/달러",
+      "value": "1,312.22원",
+      "change_pct": "-0.44%",
+      "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1d&interval=5m&events=history&includePrePost=false",
+      "note": "2026-12-08 06:43 KST Yahoo Finance regularMarketPrice, chartPreviousClose 대비, 서울 외환시장 종가 아님"
+    },
+    {
+      "name": "달러인덱스",
+      "value": "104.669",
+      "change_pct": "-0.22%",
+      "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1d&interval=5m&events=history&includePrePost=false",
+      "note": "2026-12-08 06:33 KST Yahoo Finance regularMarketPrice, chartPreviousClose 대비, 확정 일간 종가 아님"
+    },
+    {
+      "name": "금",
+      "value": "$3,803.60",
+      "change_pct": "+0.54%",
+      "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/GC%3DF?range=1d&interval=5m&events=history&includePrePost=false",
+      "note": "2026-12-08 06:32 KST Yahoo Finance regularMarketPrice, chartPreviousClose 대비, 확정 일간 종가 아님"
+    },
+    {
+      "name": "WTI",
+      "value": "$81.30",
+      "change_pct": "-2.23%",
+      "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/CL%3DF?range=1d&interval=5m&events=history&includePrePost=false",
+      "note": "2026-12-08 06:33 KST Yahoo Finance regularMarketPrice, chartPreviousClose 대비, 확정 일간 종가 아님"
+    },
+    {
+      "name": "비트코인",
+      "value": "$47,502.51",
+      "change_pct": "+1.91%",
+      "source_url": "https://api.binance.com/api/v3/ticker/24hr?symbol=BTCUSDT",
+      "note": "2026-12-08 06:44 KST Binance 24시간 ticker, lastPrice와 priceChangePercent 기준"
+    },
+    {
+      "name": "이더리움",
+      "value": "$1,448.36",
+      "change_pct": "+0.42%",
+      "source_url": "https://api.binance.com/api/v3/ticker/24hr?symbol=ETHUSDT",
+      "note": "2026-12-08 06:44 KST Binance 24시간 ticker, lastPrice와 priceChangePercent 기준"
+    },
+    {
+      "name": "미 10년물",
+      "value": "5.004%",
+      "change_pct": "-1.80bp",
+      "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/%5ETNX?range=1d&interval=5m&events=history&includePrePost=false",
+      "note": "2026-12-08 06:43 KST 조회, 최신 regularMarketPrice 5.004%와 전일 종가 5.022% 차이를 계산한 값, 전일 종가 대비 1.80bp 낮음"
+    }
+  ],
+  "macro": {
+    "rates_fx_commodities": "06:43 KST 기준 원/달러는 1,312.22원, 달러인덱스는 104.669, 금은 3,803.60달러, WTI는 81.30달러입니다. 이 네 값은 Yahoo Finance의 현재 보고값으로 확정 종가가 아닙니다. 비트코인과 이더리움은 Binance 24시간 변동률 기준입니다. 미 10년물은 5.004%로 전일 종가 5.022%보다 1.80bp 낮습니다.",
+    "notes": "연준의 올해 마지막 회의가 시작되는 주간이라 금리 경계가 이어지고, 12월 10일 물가 지표와 엔비디아 분기보고서 제출 일정이 미국 기술주와 국내 반도체의 단기 변수입니다. LG에너지솔루션은 사이버 공격 뒤 일부 생산을 재개했지만 전체 정상화와 재무 영향은 아직 확인 중입니다."
+  },
+  "top_themes": [
+    {
+      "theme": "AI 자본지출 논쟁",
+      "summary": "엔비디아의 분기보고서 제출 지연과 AI 인프라 투자 수익성에 대한 경계가 미국 반도체주를 눌렀습니다. 한국장에서는 삼성전자와 SK하이닉스가 상승 출발 뒤 하락했고, 오늘도 외국인 수급과 엔비디아 후속 공시가 핵심 확인 대상입니다.",
+      "tickers": [
+        "NVDA",
+        "MU",
+        "005930",
+        "000660"
+      ],
+      "source_url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4"
+    },
+    {
+      "theme": "연준 통화정책",
+      "summary": "미국 연준 회의를 앞두고 시장은 물가와 정책금리 경로를 다시 반영하고 있습니다. 금리와 물가 발표 전까지 성장주 변동성이 이어질 수 있다는 점이 한국 반도체의 밤사이 변수입니다.",
+      "tickers": [
+        "^TNX",
+        "SPX",
+        "IXIC"
+      ],
+      "source_url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4"
+    },
+    {
+      "theme": "개인 수급 소형주 장세",
+      "summary": "한국장에서는 해킹 사고와 양자내성암호 전환 기대가 보안과 인증주로 번져 한국정보인증이 상한가를 기록하고 삼성에스디에스도 10.08% 올랐습니다. 사이버보안과 양자내성암호는 표준 테마 목록에 직접 없는 반복 후보로 기록합니다.",
+      "tickers": [
+        "053300",
+        "018260"
+      ],
+      "source_url": "https://www.hankyung.com/article/202612074353i"
+    },
+    {
+      "theme": "2차전지 업황",
+      "summary": "LG에너지솔루션은 외부 사이버 공격으로 글로벌 생산을 선제 중단한 뒤 15곳 가운데 10곳의 생산을 재개했습니다. 나머지 공장의 점검과 전체 생산 정상화 시점, 고객 영향은 추가 확인이 필요합니다.",
+      "tickers": [
+        "373220",
+        "TSLA"
+      ],
+      "source_url": "https://apnews.com/article/korea-lg-battery-cyberattack-hack-ec86433b2652a0286e93b670fc0fda2b"
+    }
+  ],
+  "watchlist": [
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "market": "US",
+      "news": "12월 7일 5.72% 하락. 분기보고서 제출 지연과 AI 투자 수익성 우려가 부담이 됐습니다.",
+      "source_url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4"
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "market": "US",
+      "news": "12월 7일 1.04% 상승했으며 이번 확인에서 애플을 직접 다룬 새 주요 뉴스는 확인하지 못했습니다.",
+      "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/AAPL?period1=1796342400&period2=1796688000&interval=1d&events=history&includePrePost=false"
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "market": "US",
+      "news": "12월 7일 1.90% 상승했으며 이번 확인에서 마이크로소프트를 직접 다룬 새 주요 뉴스는 확인하지 못했습니다.",
+      "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/MSFT?period1=1796342400&period2=1796688000&interval=1d&events=history&includePrePost=false"
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "market": "US",
+      "news": "12월 7일 10.36% 하락. 스페이스X와의 합병 협상 종료 소식이 주가를 압박했습니다.",
+      "source_url": "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4"
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Palantir",
+      "market": "US",
+      "news": "12월 7일 0.20% 하락했으며 이번 확인에서 팔란티어를 직접 다룬 새 주요 뉴스는 확인하지 못했습니다.",
+      "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/PLTR?period1=1796342400&period2=1796688000&interval=1d&events=history&includePrePost=false"
+    },
+    {
+      "ticker": "005930",
+      "name": "삼성전자",
+      "market": "KR",
+      "news": "12월 7일 1.75% 하락. AI 투자 수익성 우려와 외국인 매도가 반도체 대형주를 눌렀습니다.",
+      "source_url": "https://pulse.mk.co.kr/news/all/12227616"
+    },
+    {
+      "ticker": "000660",
+      "name": "SK하이닉스",
+      "market": "KR",
+      "news": "12월 7일 1.52% 하락. AI 투자 불확실성과 엔비디아 보고서 제출 지연이 부담으로 작용했습니다.",
+      "source_url": "https://pulse.mk.co.kr/news/all/12227616"
+    },
+    {
+      "ticker": "373220",
+      "name": "LG에너지솔루션",
+      "market": "KR",
+      "news": "12월 7일 2.74% 하락. 사이버 공격 뒤 대부분의 글로벌 공장이 점검을 마치고 생산을 재개했지만 전체 정상화는 진행 중입니다.",
+      "source_url": "https://apnews.com/article/korea-lg-battery-cyberattack-hack-ec86433b2652a0286e93b670fc0fda2b"
+    },
+    {
+      "ticker": "005380",
+      "name": "현대차",
+      "market": "KR",
+      "news": "12월 7일 0.56% 하락 마감했습니다. 이번 확인에서 현대차를 직접 다룬 새 주요 뉴스는 확인하지 못했습니다.",
+      "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/005380.KS?period1=1796342400&period2=1796688000&interval=1d&events=history&includePrePost=false"
+    }
+  ],
+  "spotlight": [
+    {
+      "ticker": "NVDA",
+      "name": "엔비디아",
+      "market": "US",
+      "thesis": "분기보고서 제출 지연과 AI 인프라 투자 수익성 우려가 겹치며 12월 7일 5.72% 하락했습니다. 미국 기술주와 국내 반도체의 위험선호를 함께 보여주는 기준 종목입니다.",
+      "catalysts": [
+        "지연된 분기보고서 제출과 후속 설명",
+        "연준 회의와 물가 지표"
+      ],
+      "levels_watched": {
+        "support": "AP가 언급한 과거 기준 가격 125.53달러 부근",
+        "resistance": "AP가 언급한 최근 반등 고점 165달러대",
+        "analyst_target_cited": "이번 확인에서 최신 증권사 목표가 원문을 확인하지 않음"
+      },
+      "risk": "AI 인프라 투자 회수 지연, 추가 공시 불확실성, 금리 상승이 하방 변수입니다.",
+      "sources": [
+        "https://apnews.com/article/stocks-markets-nvidia-ai-oil-795ecad8f6e3515f40aa5e31b46a5fb4",
+        "https://query2.finance.yahoo.com/v8/finance/chart/NVDA?period1=1796342400&period2=1796688000&interval=1d&events=history&includePrePost=false"
+      ]
+    },
+    {
+      "ticker": "053300",
+      "name": "한국정보인증",
+      "market": "KR",
+      "thesis": "해킹 사고와 양자내성암호 전환 기대가 보안과 인증주로 번지며 12월 7일 29.93% 상승했습니다. 상승 배경은 기대감 중심으로 확인되며 실제 수주와 실적 반영 시점은 별도 확인 대상입니다.",
+      "catalysts": [
+        "기업과 공공기관의 양자내성암호 전환 관련 발표",
+        "보안 사고 후속 조사와 보안 투자 공시"
+      ],
+      "levels_watched": {
+        "support": "12월 4일 종가 8,420원 부근",
+        "resistance": "12월 7일 고가이자 종가 10,940원",
+        "analyst_target_cited": "이번 확인에서 최신 증권사 목표가 원문을 확인하지 않음"
+      },
+      "risk": "급등 뒤 변동성 확대, 기대감의 실적 전환 지연, 보안 테마 수급 이탈이 위험 요인입니다.",
+      "sources": [
+        "https://markets.hankyung.com/stock/053300",
+        "https://query2.finance.yahoo.com/v8/finance/chart/053300.KQ?period1=1796342400&period2=1796688000&interval=1d&events=history&includePrePost=false"
+      ]
+    },
+    {
+      "ticker": "373220",
+      "name": "LG에너지솔루션",
+      "market": "KR",
+      "thesis": "외부 사이버 공격으로 글로벌 생산시설을 선제적으로 중단한 뒤 15곳 가운데 10곳이 재개됐습니다. 생산 정상화 속도와 고객 영향, 재무 영향이 주가의 확인 변수입니다.",
+      "catalysts": [
+        "잔여 생산시설의 점검 완료와 재가동 공지",
+        "회사와 관계 당국의 공격 원인과 영향 조사"
+      ],
+      "levels_watched": {
+        "support": "한국경제 시세 페이지의 52주 최저 286,000원",
+        "resistance": "12월 7일 장중 고가 317,000원",
+        "analyst_target_cited": "이번 확인에서 최신 증권사 목표가 원문을 확인하지 않음"
+      },
+      "risk": "생산 재개 지연, 고객사 공급 차질, 사이버 공격의 추가 영향과 비용 부담이 위험 요인입니다.",
+      "sources": [
+        "https://apnews.com/article/korea-lg-battery-cyberattack-hack-ec86433b2652a0286e93b670fc0fda2b",
+        "https://markets.hankyung.com/stock/373220"
+      ]
+    }
+  ],
+  "disclaimer": "⚠️ 본 브리핑은 공개된 뉴스와 시장 데이터를 정리한 정보 제공용 자료이며, 투자 권유나 특정 종목 매수, 매도 추천이 아닙니다. 모든 투자 판단과 책임은 본인에게 있습니다. 인용된 목표가와 전망은 각 출처의 의견입니다."
+}
