@@ -1,0 +1,548 @@
+{
+  "date": "2026-12-16",
+  "generated_at_kst": "2026-12-16T06:45:51+09:00",
+  "mode": "new",
+  "headline": "AI 투자 불안과 강달러에 코스피 급락, 코스닥은 로봇주로 반등",
+  "mail_title": "코스피 5천선, 로봇주가 버텼다",
+  "kr": {
+    "preview": "어제는 12월 15일 코스피가 5,010.04로 2.36% 내려 5,000선을 간신히 지켰고, 코스닥은 740.52로 0.86% 올랐습니다. 외국인은 코스피에서 2조8,000억원대 순매도했고, 삼성전자와 SK하이닉스는 AI 투자와 추가 금리 인상 우려, 하이닉스 자사주 매입 종료 임박에 각각 2.17%와 3.02% 하락했습니다. 밤사이 미국장은 S&P 500이 1.3%, 나스닥이 0.9%, 다우가 1.6% 하락했고, 엔비디아와 애플, 마이크로소프트가 약세를 주도했습니다. 오라클의 실적은 예상보다 좋았지만 현금흐름과 수주 잔고 감소가 함께 부각돼, 오늘 한국장은 반도체와 외국인 수급, 원달러 1,344원대가 핵심 변수입니다.",
+    "indices": [
+      {
+        "name": "코스피",
+        "value": "5,010.04",
+        "change_pct": "-2.36%",
+        "source_urls": [
+          "https://en.yna.co.kr/view/AEN20261215006452320?section=k-biz%2Fstocks",
+          "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd?bld=dbms%2FMDC_OUT%2FSTAT%2Fstandard%2FMDCSTAT02202_OUT&locale=ko_KR&inqTpCd=1&trdVolVal=2&askBid=3&strtDd=20261215&endDd=20261215&etf=1&etn=1&elw=1&mktId=STK"
+        ]
+      },
+      {
+        "name": "코스닥",
+        "value": "740.52",
+        "change_pct": "+0.86%",
+        "source_urls": [
+          "https://en.yna.co.kr/view/AEN20261215006452320?section=k-biz%2Fstocks",
+          "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd?bld=dbms%2FMDC_OUT%2FSTAT%2Fstandard%2FMDCSTAT02202_OUT&locale=ko_KR&inqTpCd=1&trdVolVal=2&askBid=3&strtDd=20261215&endDd=20261215&etf=1&etn=1&elw=1&mktId=KSQ"
+        ]
+      }
+    ],
+    "hot_stocks": [
+      {
+        "ticker": "005930",
+        "name": "삼성전자",
+        "change_pct": "-2.17%",
+        "reason": "AI 인프라 투자와 추가 금리 인상 우려가 겹친 가운데 외국인 매도가 집중되며 17만1,700원으로 하락했습니다. 장중에는 16만9,400원까지 밀려 시가총액 1,000조원 아래로 내려갔다가 일부 회복했습니다.",
+        "source_url": "https://www.yna.co.kr/view/AKR20261215043152008?section=economy%2Feconomic-policy",
+        "source_urls": [
+          "https://www.yna.co.kr/view/AKR20261215043152008?section=economy%2Feconomic-policy",
+          "https://web3.newspim.com/news/view/20261215000136",
+          "https://query1.finance.yahoo.com/v8/finance/chart/005930.KS?range=5d&interval=1d&events=history&includePrePost=false"
+        ]
+      },
+      {
+        "ticker": "000660",
+        "name": "SK하이닉스",
+        "change_pct": "-3.02%",
+        "reason": "미국 반도체주 약세와 AI 인프라 투자 자금 조달 불확실성이 이어진 가운데, 20조원 규모 자사주 매입이 마무리 단계에 들어가 수급 공백 우려도 겹쳤습니다. 종가는 115만5,000원이며 장중 저가는 111만5,000원이었습니다.",
+        "source_url": "https://www.yna.co.kr/view/AKR20261215043152008?section=economy%2Feconomic-policy",
+        "source_urls": [
+          "https://www.yna.co.kr/view/AKR20261215043152008?section=economy%2Feconomic-policy",
+          "https://web3.newspim.com/news/view/20261215000136",
+          "https://query1.finance.yahoo.com/v8/finance/chart/000660.KS?range=5d&interval=1d&events=history&includePrePost=false"
+        ]
+      },
+      {
+        "ticker": "105560",
+        "name": "KB금융",
+        "change_pct": "-7.14%",
+        "reason": "금융업 업종지수가 4.14% 내려 코스피 급락을 확대했고, KB금융은 13만4,000원으로 7.14% 하락했습니다. 당일 개별 계약이나 공시보다 AI 투자 불안과 추가 긴축 우려가 만든 금융주 전반의 약세가 두드러졌습니다.",
+        "source_url": "https://en.yna.co.kr/view/AEN20261215006452320?section=k-biz%2Fstocks",
+        "source_urls": [
+          "https://en.yna.co.kr/view/AEN20261215006452320?section=k-biz%2Fstocks",
+          "https://stock.mk.co.kr/domestic/index/type",
+          "https://query1.finance.yahoo.com/v8/finance/chart/105560.KS?range=5d&interval=1d&events=history&includePrePost=false"
+        ]
+      },
+      {
+        "ticker": "277810",
+        "name": "레인보우로보틱스",
+        "change_pct": "+7.98%",
+        "reason": "코스닥 시가총액 상위 종목 가운데 60만9,000원으로 7.98% 올라 시장의 상대적 강세를 대표했습니다. 확인된 당일 원문에는 단일 공시 촉매가 제시되지 않아 등락과 시장 상대강세만 기록합니다.",
+        "source_url": "https://en.yna.co.kr/view/AEN20261215006452320?section=k-biz%2Fstocks",
+        "source_urls": [
+          "https://en.yna.co.kr/view/AEN20261215006452320?section=k-biz%2Fstocks",
+          "https://query1.finance.yahoo.com/v8/finance/chart/277810.KQ?range=5d&interval=1d&events=history&includePrePost=false"
+        ]
+      }
+    ]
+  },
+  "us": {
+    "recap": "미국 3대 지수는 AI 수익성, 인플레이션과 금리 우려로 하락했습니다. S&P 500은 6,893.46으로 1.3%, 나스닥은 23,106.43으로 0.9%, 다우는 47,713.51로 1.6% 내렸습니다. 엔비디아, 애플, 마이크로소프트가 지수를 누른 반면 오라클은 예상보다 나은 실적 뒤 상승했습니다.",
+    "indices": [
+      {
+        "name": "S&P 500",
+        "value": "6,893.46",
+        "change_pct": "-1.3%",
+        "source_urls": [
+          "https://apnews.com/article/wall-street-stocks-dow-nasdaq-37b550b57015b933455a6c8c7a94d4cc",
+          "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=5d&interval=1d&events=history&includePrePost=false"
+        ]
+      },
+      {
+        "name": "나스닥",
+        "value": "23,106.43",
+        "change_pct": "-0.9%",
+        "source_urls": [
+          "https://apnews.com/article/wall-street-stocks-dow-nasdaq-37b550b57015b933455a6c8c7a94d4cc",
+          "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?range=5d&interval=1d&events=history&includePrePost=false"
+        ]
+      },
+      {
+        "name": "다우",
+        "value": "47,713.51",
+        "change_pct": "-1.6%",
+        "source_urls": [
+          "https://apnews.com/article/wall-street-stocks-dow-nasdaq-37b550b57015b933455a6c8c7a94d4cc",
+          "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?range=5d&interval=1d&events=history&includePrePost=false"
+        ]
+      }
+    ],
+    "notable": [
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA",
+        "change_pct": "-3.56%",
+        "reason": "AI 수익성 우려와 금리 경계가 이어진 가운데 119.22달러로 3.56% 하락해 미국 기술주 약세를 주도했습니다.",
+        "source_url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-37b550b57015b933455a6c8c7a94d4cc",
+        "source_urls": [
+          "https://apnews.com/article/wall-street-stocks-dow-nasdaq-37b550b57015b933455a6c8c7a94d4cc",
+          "https://query1.finance.yahoo.com/v8/finance/chart/NVDA?range=5d&interval=1d&events=history&includePrePost=false"
+        ]
+      },
+      {
+        "ticker": "AAPL",
+        "name": "Apple",
+        "change_pct": "-1.50%",
+        "reason": "대형 기술주 전반의 변동성이 커지면서 327.68달러로 1.50% 하락했고, AP는 애플을 지수를 누른 종목으로 언급했습니다.",
+        "source_url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-37b550b57015b933455a6c8c7a94d4cc",
+        "source_urls": [
+          "https://apnews.com/article/wall-street-stocks-dow-nasdaq-37b550b57015b933455a6c8c7a94d4cc",
+          "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=5d&interval=1d&events=history&includePrePost=false"
+        ]
+      },
+      {
+        "ticker": "MSFT",
+        "name": "Microsoft",
+        "change_pct": "-1.38%",
+        "reason": "AI 투자 수익성에 대한 불안이 이어지며 422.28달러로 1.38% 하락했고, AP는 마이크로소프트를 지수 하락에 영향을 준 기술주로 꼽았습니다.",
+        "source_url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-37b550b57015b933455a6c8c7a94d4cc",
+        "source_urls": [
+          "https://apnews.com/article/wall-street-stocks-dow-nasdaq-37b550b57015b933455a6c8c7a94d4cc",
+          "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?range=5d&interval=1d&events=history&includePrePost=false"
+        ]
+      },
+      {
+        "ticker": "ORCL",
+        "name": "Oracle",
+        "change_pct": "+9.86%",
+        "reason": "시장 예상치를 웃돈 분기 실적에 힘입어 108.32달러로 9.86% 올랐지만, 현금흐름 적자와 수주 잔고 감소가 AI 투자 우려를 완전히 해소하지는 못했습니다.",
+        "source_url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-37b550b57015b933455a6c8c7a94d4cc",
+        "source_urls": [
+          "https://apnews.com/article/wall-street-stocks-dow-nasdaq-37b550b57015b933455a6c8c7a94d4cc",
+          "https://query1.finance.yahoo.com/v8/finance/chart/ORCL?range=5d&interval=1d&events=history&includePrePost=false"
+        ]
+      }
+    ]
+  },
+  "sectors": {
+    "kr": [
+      {
+        "name": "반도체",
+        "change_pct": "-2.59%",
+        "note": "2026-12-15 대표종목 기준, 삼성전자 -2.17%와 SK하이닉스 -3.02%의 산술평균",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/005930.KS?range=5d&interval=1d&events=history&includePrePost=false"
+      },
+      {
+        "name": "IT/기술",
+        "change_pct": "-0.26%",
+        "note": "2026-12-15 15:32 KST 매일경제 KOSPI 업종지수, 원문 IT 서비스",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "통신",
+        "change_pct": "+0.36%",
+        "note": "2026-12-15 15:32 KST 매일경제 KOSPI 업종지수, 원문 통신업",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "바이오/제약",
+        "change_pct": "-5.09%",
+        "note": "2026-12-15 15:32 KST 매일경제 KOSPI 업종지수, 원문 의약품",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "금융",
+        "change_pct": "-4.14%",
+        "note": "2026-12-15 15:32 KST 매일경제 KOSPI 업종지수, 원문 금융업",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "유통/소비재",
+        "change_pct": "-3.52%",
+        "note": "2026-12-15 15:32 KST 매일경제 KOSPI 업종지수, 원문 유통업",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "자동차",
+        "change_pct": "-1.15%",
+        "note": "2026-12-15 15:32 KST 매일경제 KOSPI 업종지수, 원문 운수장비",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "2차전지",
+        "change_pct": "-0.41%",
+        "note": "2026-12-15 대표종목 기준, LG에너지솔루션 +0.72%와 삼성SDI -1.55%의 산술평균",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/006400.KS?range=5d&interval=1d&events=history&includePrePost=false"
+      },
+      {
+        "name": "조선/방산",
+        "change_pct": "-0.86%",
+        "note": "2026-12-15 15:32 KST 매일경제 KOSPI 업종지수, 원문 기계",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "건설",
+        "change_pct": "-2.65%",
+        "note": "2026-12-15 15:32 KST 매일경제 KOSPI 업종지수, 원문 건설업",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "화학/소재",
+        "change_pct": "-1.08%",
+        "note": "2026-12-15 15:32 KST 매일경제 KOSPI 업종지수, 원문 화학",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "철강/금속",
+        "change_pct": "-0.32%",
+        "note": "2026-12-15 15:32 KST 매일경제 KOSPI 업종지수, 원문 철강및금속",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "인터넷/게임",
+        "change_pct": "-0.25%",
+        "note": "2026-12-15 15:32 KST 매일경제 KOSPI 업종지수, 원문 서비스업",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "엔터/미디어",
+        "change_pct": "-2.19%",
+        "note": "2026-12-15 15:32 KST 매일경제 KOSPI 업종지수, 원문 오락 문화",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      }
+    ],
+    "us": [
+      {
+        "name": "반도체",
+        "change_pct": "-0.74%",
+        "note": "2026-12-15 SOXX 정규장 종가 128.40달러, 전일 129.36달러 대비",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/SOXX?range=5d&interval=1d&events=history&includePrePost=false"
+      },
+      {
+        "name": "기술(빅테크)",
+        "change_pct": "-0.78%",
+        "note": "2026-12-15 XLK 정규장 종가 152.00달러, 전일 153.19달러 대비",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLK?range=5d&interval=1d&events=history&includePrePost=false"
+      },
+      {
+        "name": "통신서비스",
+        "change_pct": "-0.77%",
+        "note": "2026-12-15 XLC 정규장 종가 108.01달러, 전일 108.85달러 대비",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLC?range=5d&interval=1d&events=history&includePrePost=false"
+      },
+      {
+        "name": "헬스케어",
+        "change_pct": "-1.41%",
+        "note": "2026-12-15 XLV 정규장 종가 175.89달러, 전일 178.40달러 대비",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLV?range=5d&interval=1d&events=history&includePrePost=false"
+      },
+      {
+        "name": "금융",
+        "change_pct": "-1.58%",
+        "note": "2026-12-15 XLF 정규장 종가 52.81달러, 전일 53.66달러 대비",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLF?range=5d&interval=1d&events=history&includePrePost=false"
+      },
+      {
+        "name": "경기소비재",
+        "change_pct": "-1.53%",
+        "note": "2026-12-15 XLY 정규장 종가 113.66달러, 전일 115.43달러 대비",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLY?range=5d&interval=1d&events=history&includePrePost=false"
+      },
+      {
+        "name": "필수소비재",
+        "change_pct": "-1.29%",
+        "note": "2026-12-15 XLP 정규장 종가 87.90달러, 전일 89.05달러 대비",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLP?range=5d&interval=1d&events=history&includePrePost=false"
+      },
+      {
+        "name": "산업재",
+        "change_pct": "-1.83%",
+        "note": "2026-12-15 XLI 정규장 종가 159.19달러, 전일 162.15달러 대비",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLI?range=5d&interval=1d&events=history&includePrePost=false"
+      },
+      {
+        "name": "소재",
+        "change_pct": "-2.24%",
+        "note": "2026-12-15 XLB 정규장 종가 48.00달러, 전일 49.10달러 대비",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLB?range=5d&interval=1d&events=history&includePrePost=false"
+      },
+      {
+        "name": "에너지",
+        "change_pct": "-2.26%",
+        "note": "2026-12-15 XLE 정규장 종가 56.96달러, 전일 58.28달러 대비",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLE?range=5d&interval=1d&events=history&includePrePost=false"
+      },
+      {
+        "name": "유틸리티",
+        "change_pct": "-0.62%",
+        "note": "2026-12-15 XLU 정규장 종가 41.89달러, 전일 42.15달러 대비",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLU?range=5d&interval=1d&events=history&includePrePost=false"
+      },
+      {
+        "name": "부동산",
+        "change_pct": "-0.07%",
+        "note": "2026-12-15 XLRE 정규장 종가 43.51달러, 전일 43.54달러 대비",
+        "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/XLRE?range=5d&interval=1d&events=history&includePrePost=false"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "name": "원/달러",
+      "value": "1,344.4원",
+      "change_pct": "+1.67%",
+      "source_url": "https://en.yna.co.kr/view/AEN20261215006452320?section=k-biz%2Fstocks",
+      "note": "2026-12-15 서울 외환시장 종가, 2026-12-14 전 거래일 종가 대비"
+    },
+    {
+      "name": "달러인덱스",
+      "value": "105.79",
+      "change_pct": "-0.13%",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=5d&interval=1d&events=history&includePrePost=false",
+      "note": "2026-12-15 일일 종가, 전일 종가 대비"
+    },
+    {
+      "name": "금",
+      "value": "$3,729.60",
+      "change_pct": "+1.08%",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=5d&interval=1d&events=history&includePrePost=false",
+      "note": "2026-12-15 COMEX 금 선물 일일 종가, 전일 거래일 종가 대비"
+    },
+    {
+      "name": "WTI",
+      "value": "$75.99",
+      "change_pct": "-1.97%",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?range=5d&interval=1d&events=history&includePrePost=false",
+      "note": "2026-12-15 WTI 선물 일일 종가, 전일 거래일 종가 대비"
+    },
+    {
+      "name": "비트코인",
+      "value": "$45,303",
+      "change_pct": "-2.48%",
+      "source_url": "https://api.binance.com/api/v3/ticker/24hr?symbol=BTCUSDT",
+      "note": "2026-12-16 06:46 KST 조회값, 직전 24시간 변동이며 일봉 종가 아님"
+    },
+    {
+      "name": "이더리움",
+      "value": "$1,405.70",
+      "change_pct": "-1.46%",
+      "source_url": "https://api.binance.com/api/v3/ticker/24hr?symbol=ETHUSDT",
+      "note": "2026-12-16 06:46 KST 조회값, 직전 24시간 변동이며 일봉 종가 아님"
+    },
+    {
+      "name": "미 10년물",
+      "value": "4.839%",
+      "change_pct": "-2bp",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?range=5d&interval=1d&events=history&includePrePost=false",
+      "note": "2026-12-15 종가 4.839%, 2026-12-14 전일 종가 4.859% 대비 2bp 낮음"
+    }
+  ],
+  "macro": {
+    "rates_fx_commodities": "원달러 서울 외환시장 종가 1,344.4원, 달러인덱스 105.79, 금 3,729.60달러, WTI 75.99달러, 미 10년물 4.839%로 확인했습니다. 미 10년물은 전일 종가보다 2bp 낮았습니다.",
+    "notes": "AI 투자 자금 조달 우려와 추가 금리 인상 경계가 미국과 한국 대형 기술주를 눌렀고, 원달러 상승은 외국인 수급 부담을 키웠습니다. 미국 도매물가가 11월에 둔화했다는 소식이 있었지만 물가와 금리 불안은 남았고, 오라클은 매출이 예상보다 좋았지만 현금흐름 적자와 수주 잔고 감소가 함께 부각됐습니다."
+  },
+  "top_themes": [
+    {
+      "theme": "AI 자본지출 논쟁",
+      "summary": "오라클이 예상보다 나은 분기 매출을 냈지만 자본지출 308억달러, 잉여현금흐름 244억달러 적자, 수주 지표의 직전 분기 대비 감소가 함께 부각되며 AI 인프라 투자 수익성 우려가 이어졌습니다.",
+      "tickers": [
+        "ORCL",
+        "NVDA",
+        "005930",
+        "000660"
+      ],
+      "source_url": "https://www.yna.co.kr/view/AKR20261215043152008?section=economy%2Feconomic-policy"
+    },
+    {
+      "theme": "연준 통화정책",
+      "summary": "추가 금리 인상 가능성에 대한 경계가 AI주와 금융주를 함께 눌렀습니다. 미국 도매물가가 둔화했지만 시장은 물가와 금리 경로를 다시 확인하는 분위기였습니다.",
+      "tickers": [
+        "NVDA",
+        "AAPL",
+        "MSFT",
+        "XLF"
+      ],
+      "source_url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-37b550b57015b933455a6c8c7a94d4cc"
+    },
+    {
+      "theme": "환율과 외국인 수급",
+      "summary": "원달러 서울 외환시장 종가는 1,344.4원으로 전 거래일보다 1.67% 올랐고, 외국인은 유가증권시장에서 2조8,000억원대 순매도를 기록했습니다.",
+      "tickers": [
+        "005930",
+        "000660",
+        "105560"
+      ],
+      "source_url": "https://en.yna.co.kr/view/AEN20261215006452320?section=k-biz%2Fstocks"
+    },
+    {
+      "theme": "메모리 사이클",
+      "summary": "SK하이닉스 자사주 매입이 마무리 단계에 들어간 가운데 12월 17일 예정된 마이크론 실적과 다음 분기 가이던스가 메모리 투자심리의 다음 확인점입니다.",
+      "tickers": [
+        "005930",
+        "000660",
+        "MU"
+      ],
+      "source_url": "https://web3.newspim.com/news/view/20261215000136"
+    }
+  ],
+  "watchlist": [
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "market": "US",
+      "news": "12월 15일 미국장에서 119.22달러로 3.56% 하락했고, AP는 엔비디아를 지수를 누른 기술주로 언급했습니다.",
+      "source_url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-37b550b57015b933455a6c8c7a94d4cc"
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "market": "US",
+      "news": "12월 15일 미국장에서 327.68달러로 1.50% 하락했고, 대형 기술주 변동성 확대의 영향을 받았습니다.",
+      "source_url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-37b550b57015b933455a6c8c7a94d4cc"
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "market": "US",
+      "news": "12월 15일 미국장에서 422.28달러로 1.38% 하락했고, AP는 마이크로소프트를 지수 하락에 영향을 준 기술주로 꼽았습니다.",
+      "source_url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-37b550b57015b933455a6c8c7a94d4cc"
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla",
+      "market": "US",
+      "news": "12월 15일 종가는 366.18달러로 전일보다 1.00% 올랐습니다. 이번 브리핑에서 별도 당일 뉴스 촉매는 확인하지 않았습니다.",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TSLA?range=5d&interval=1d&events=history&includePrePost=false"
+    },
+    {
+      "ticker": "PLTR",
+      "name": "Palantir",
+      "market": "US",
+      "news": "12월 15일 종가는 177.96달러로 전일보다 1.18% 올랐습니다. 이번 브리핑에서 별도 당일 뉴스 촉매는 확인하지 않았습니다.",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/PLTR?range=5d&interval=1d&events=history&includePrePost=false"
+    },
+    {
+      "ticker": "005930",
+      "name": "삼성전자",
+      "market": "KR",
+      "news": "12월 15일 17만1,700원으로 2.17% 하락했습니다. 장중 시가총액 1,000조원 아래로 밀렸고 외국인 순매도 상위에 올랐습니다.",
+      "source_url": "https://www.yna.co.kr/view/AKR20261215043152008?section=economy%2Feconomic-policy"
+    },
+    {
+      "ticker": "000660",
+      "name": "SK하이닉스",
+      "market": "KR",
+      "news": "12월 15일 115만5,000원으로 3.02% 하락했습니다. AI 투자 불안과 자사주 매입 종료 임박에 따른 수급 공백 우려가 함께 언급됐습니다.",
+      "source_url": "https://www.yna.co.kr/view/AKR20261215043152008?section=economy%2Feconomic-policy"
+    },
+    {
+      "ticker": "373220",
+      "name": "LG에너지솔루션",
+      "market": "KR",
+      "news": "12월 15일 34만8,500원으로 0.72% 올라 대형주 약세 속 상승 종목으로 기록됐습니다.",
+      "source_url": "https://en.yna.co.kr/view/AEN20261215006452320?section=k-biz%2Fstocks"
+    },
+    {
+      "ticker": "005380",
+      "name": "현대차",
+      "market": "KR",
+      "news": "12월 15일 26만9,000원으로 0.74% 하락했습니다. 연합뉴스는 대형주 대부분이 내린 흐름 속 현대차 약세를 집계했습니다.",
+      "source_url": "https://en.yna.co.kr/view/AEN20261215006452320?section=k-biz%2Fstocks"
+    }
+  ],
+  "spotlight": [
+    {
+      "ticker": "000660",
+      "name": "SK하이닉스",
+      "market": "KR",
+      "thesis": "12월 15일 3.02% 하락한 115만5,000원으로 마감했습니다. AI 인프라 투자 수익성 우려와 추가 금리 인상 경계, 자사주 매입 종료 임박에 따른 수급 공백 가능성이 동시에 확인된 종목입니다.",
+      "catalysts": [
+        "12월 17일 예정된 마이크론 실적과 다음 분기 가이던스 확인",
+        "자사주 매입 종료 뒤 외국인 수급 변화"
+      ],
+      "levels_watched": {
+        "support": "2026-12-15 장중 저가 111만5,000원",
+        "resistance": "2026-12-15 장중 고가 118만7,000원",
+        "analyst_target_cited": "이번 브리핑에서 증권사 목표가를 인용하지 않음"
+      },
+      "risk": "AI 인프라 투자 회수 우려가 커지거나 자사주 매입 종료 뒤 외국인 매도가 이어지면 변동성이 커질 수 있습니다.",
+      "sources": [
+        "https://www.yna.co.kr/view/AKR20261215043152008?section=economy%2Feconomic-policy",
+        "https://web3.newspim.com/news/view/20261215000136",
+        "https://query1.finance.yahoo.com/v8/finance/chart/000660.KS?range=5d&interval=1d&events=history&includePrePost=false"
+      ]
+    },
+    {
+      "ticker": "005930",
+      "name": "삼성전자",
+      "market": "KR",
+      "thesis": "12월 15일 장중 시가총액 1,000조원 아래로 내려갔다가 17만1,700원으로 마감했습니다. 미국 기술주 약세, AI 투자 불안, 외국인 매도라는 세 가지 변수가 동시에 반영된 대표 대형주입니다.",
+      "catalysts": [
+        "미국 반도체주 후속 흐름과 한국장 외국인 현물 수급",
+        "메모리 업황을 확인할 마이크론 실적과 가이던스"
+      ],
+      "levels_watched": {
+        "support": "2026-12-15 장중 저가 16만9,400원",
+        "resistance": "2026-12-15 장중 고가 17만6,400원",
+        "analyst_target_cited": "이번 브리핑에서 증권사 목표가를 인용하지 않음"
+      },
+      "risk": "AI 투자 수익성 논쟁과 외국인 매도가 재확대되면 장중 저가 아래로 변동성이 커질 수 있습니다.",
+      "sources": [
+        "https://www.yna.co.kr/view/AKR20261215043152008?section=economy%2Feconomic-policy",
+        "https://web3.newspim.com/news/view/20261215000136",
+        "https://query1.finance.yahoo.com/v8/finance/chart/005930.KS?range=5d&interval=1d&events=history&includePrePost=false"
+      ]
+    },
+    {
+      "ticker": "277810",
+      "name": "레인보우로보틱스",
+      "market": "KR",
+      "thesis": "코스닥 시가총액 상위 종목 중 60만9,000원으로 7.98% 올라 코스닥의 상대적 강세를 대표했습니다. 당일 단일 공시 촉매는 확인되지 않아 로봇 관련 수급과 변동성 자체를 관찰하는 종목입니다.",
+      "catalysts": [
+        "추가 공시와 로봇 관련주 거래대금 변화",
+        "코스닥 강세가 대형 성장주로 이어지는지 여부"
+      ],
+      "levels_watched": {
+        "support": "2026-12-15 장중 저가 56만3,000원",
+        "resistance": "2026-12-15 장중 고가 61만원",
+        "analyst_target_cited": "이번 브리핑에서 증권사 목표가를 인용하지 않음"
+      },
+      "risk": "당일 촉매가 확인되지 않은 상승이어서 거래대금이 줄거나 코스닥 위험선호가 약해지면 되돌림이 커질 수 있습니다.",
+      "sources": [
+        "https://en.yna.co.kr/view/AEN20261215006452320?section=k-biz%2Fstocks",
+        "https://query1.finance.yahoo.com/v8/finance/chart/277810.KQ?range=5d&interval=1d&events=history&includePrePost=false"
+      ]
+    }
+  ],
+  "disclaimer": "⚠️ 본 브리핑은 공개된 뉴스와 시장 데이터를 정리한 정보 제공용 자료이며, 투자 권유나 특정 종목 매수나 매도 추천이 아닙니다. 모든 투자 판단과 책임은 본인에게 있습니다. 인용된 목표가와 전망은 각 출처의 의견입니다."
+}
