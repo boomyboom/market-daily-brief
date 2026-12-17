@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-17",
+  "session": "kr_close",
+  "generated_at_kst": "2026-12-17T17:37:27+09:00",
+  "headline": "기관이 반도체와 금융주를 끌어올려 코스피 5,153선, 외국인 매도에도 이틀째 상승",
+  "mail_title": "기관 8,367억 순매수, 코스피 2.26% 상승",
+  "kr": {
+    "preview": "코스피는 기관이 8,366.7억원 순매수하며 2.26% 올라 5,153.66에 마감했다. 미국 반도체주 강세와 대중국 반도체 수출 규제 완화 기대가 삼성전자와 SK하이닉스를 끌어올렸지만, 마이크론 실적을 앞둔 경계감으로 장중 고점에서 상승폭을 줄였다. 코스닥은 외국인과 기관의 동반 순매수로 1.49% 상승했다.",
+    "indices": [
+      {
+        "name": "코스피",
+        "value": "5,153.66",
+        "change_pct": "+2.26%",
+        "source_urls": [
+          "https://stock.mk.co.kr/news/view/1219359"
+        ]
+      },
+      {
+        "name": "코스닥",
+        "value": "743.46",
+        "change_pct": "+1.49%",
+        "source_urls": [
+          "https://stock.mk.co.kr/news/view/1219359"
+        ]
+      }
+    ],
+    "hot_stocks": [
+      {
+        "ticker": "000660",
+        "name": "SK하이닉스",
+        "change_pct": "+4.08%",
+        "reason": "미국 반도체주 강세와 대중국 반도체 수출 규제 완화 기대가 투자심리를 되살렸고, 마이크론 실적을 앞둔 메모리 기대가 매수세로 이어졌다.",
+        "source_url": "https://stock.mk.co.kr/news/view/1219361",
+        "source_urls": [
+          "https://stock.mk.co.kr/news/view/1219361",
+          "https://stock.mk.co.kr/news/view/1219359"
+        ]
+      },
+      {
+        "ticker": "005930",
+        "name": "삼성전자",
+        "change_pct": "+2.87%",
+        "reason": "미국 반도체주 강세와 대중국 반도체 수출 규제 완화 기대가 반도체 대형주 매수로 이어졌고, 마이크론 실적을 앞둔 경계감으로 장중 상승폭은 줄었다.",
+        "source_url": "https://stock.mk.co.kr/news/view/1219361",
+        "source_urls": [
+          "https://stock.mk.co.kr/news/view/1219361",
+          "https://stock.mk.co.kr/news/view/1219359"
+        ]
+      },
+      {
+        "ticker": "032830",
+        "name": "삼성생명",
+        "change_pct": "+6.72%",
+        "reason": "금융당국의 연내 해약환급금준비금 제도 완화로 보험사의 준비금 적립 부담이 줄어들 수 있다는 기대가 보험주를 끌어올렸다.",
+        "source_url": "https://stock.mk.co.kr/news/view/1219359",
+        "source_urls": [
+          "https://stock.mk.co.kr/news/view/1219359",
+          "https://www.yna.co.kr/view/AKR20261217086400008?section=economy/all"
+        ]
+      },
+      {
+        "ticker": "018260",
+        "name": "삼성에스디에스",
+        "change_pct": "+6.97%",
+        "reason": "최근 해킹 사고와 AI를 활용한 사이버 공격 우려로 기업의 보안 솔루션 투자 확대 기대가 커지며 보안과 소프트웨어주가 강세를 보였다.",
+        "source_url": "https://stock.mk.co.kr/news/view/1219359",
+        "source_urls": [
+          "https://stock.mk.co.kr/news/view/1219359",
+          "https://www.hankyung.com/article/2026121754466"
+        ]
+      },
+      {
+        "ticker": "053800",
+        "name": "안랩",
+        "change_pct": "+25.71%",
+        "reason": "AI 발전으로 사이버 공격의 속도와 정교함이 높아질 수 있다는 우려, 최근 해킹 사고와 보안 투자 확대 기대가 겹치며 급등했다.",
+        "source_url": "https://markets.hankyung.com/stock/053800",
+        "source_urls": [
+          "https://markets.hankyung.com/stock/053800",
+          "https://www.hankyung.com/article/2026121754466",
+          "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261217_0003912719"
+        ]
+      }
+    ]
+  },
+  "sectors": {
+    "kr": [
+      {
+        "name": "반도체",
+        "change_pct": "+3.48%",
+        "note": "2026-12-17 대표종목 기준, 삼성전자 +2.87%와 SK하이닉스 +4.08% 산술평균",
+        "source_url": "https://stock.mk.co.kr/news/view/1219361"
+      },
+      {
+        "name": "IT/기술",
+        "change_pct": "+2.22%",
+        "note": "2026-12-17 15:33 KST 매일경제 KOSPI 업종지수, 원문 IT 서비스",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "통신",
+        "change_pct": "-0.28%",
+        "note": "2026-12-17 15:33 KST 매일경제 KOSPI 업종지수, 원문 통신업",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "바이오/제약",
+        "change_pct": "+0.51%",
+        "note": "2026-12-17 15:33 KST 매일경제 KOSPI 업종지수, 원문 의약품",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "금융",
+        "change_pct": "+2.30%",
+        "note": "2026-12-17 15:33 KST 매일경제 KOSPI 업종지수, 원문 금융업",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "유통/소비재",
+        "change_pct": "+2.65%",
+        "note": "2026-12-17 15:33 KST 매일경제 KOSPI 업종지수, 원문 유통업",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "자동차",
+        "change_pct": "-0.60%",
+        "note": "2026-12-17 15:33 KST 매일경제 KOSPI 업종지수, 원문 운수장비",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "2차전지",
+        "change_pct": "-1.12%",
+        "note": "2026-12-17 대표종목 기준, LG에너지솔루션 -0.28%, 삼성SDI -2.27%, 포스코퓨처엠 -0.81% 산술평균",
+        "source_url": "https://stock.mk.co.kr/price/foreigner/KR7373220003"
+      },
+      {
+        "name": "조선/방산",
+        "change_pct": "+1.80%",
+        "note": "2026-12-17 15:33 KST 매일경제 KOSPI 업종지수, 원문 기계",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "건설",
+        "change_pct": "+1.37%",
+        "note": "2026-12-17 15:33 KST 매일경제 KOSPI 업종지수, 원문 건설업",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "화학/소재",
+        "change_pct": "+0.01%",
+        "note": "2026-12-17 15:33 KST 매일경제 KOSPI 업종지수, 원문 화학",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "철강/금속",
+        "change_pct": "-0.12%",
+        "note": "2026-12-17 15:33 KST 매일경제 KOSPI 업종지수, 원문 철강및금속",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "인터넷/게임",
+        "change_pct": "+1.70%",
+        "note": "2026-12-17 15:33 KST 매일경제 KOSPI 업종지수, 원문 서비스업",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      },
+      {
+        "name": "엔터/미디어",
+        "change_pct": "-2.34%",
+        "note": "2026-12-17 15:33 KST 매일경제 KOSPI 업종지수, 원문 오락문화",
+        "source_url": "https://stock.mk.co.kr/domestic/index/type"
+      }
+    ]
+  },
+  "assets": [
+    {
+      "name": "원/달러",
+      "value": "1,344.8원",
+      "change_pct": "+0.39%",
+      "note": "2026-12-17 15:30 KST 서울 외환시장 주간거래 종가, 전장보다 5.2원 상승, 전장 1,339.6원 대비 상대 등락률",
+      "source_url": "https://stock.mk.co.kr/news/view/1219359"
+    },
+    {
+      "name": "달러인덱스",
+      "value": "106.438",
+      "change_pct": "-0.17%",
+      "note": "2026-12-17 17:27:21 KST 조회, Yahoo Finance 현재값 106.438, 전일 기준값 106.618 대비 상대 등락률, 미국 거래 중인 현재값이며 확정 일간 종가 아님",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1d&interval=5m&events=history&includePrePost=false"
+    },
+    {
+      "name": "금",
+      "value": "$3,690.30",
+      "change_pct": "+1.42%",
+      "note": "2026-12-17 17:27:22 KST 조회, Yahoo Finance 현재값 3690.3, 전일 기준값 3638.8 대비 상대 등락률, 미국 거래 중인 현재값이며 확정 일간 종가 아님",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=1d&interval=5m&events=history&includePrePost=false"
+    },
+    {
+      "name": "WTI",
+      "value": "$79.89",
+      "change_pct": "+1.98%",
+      "note": "2026-12-17 17:26:29 KST 조회, Yahoo Finance 현재값 79.89, 전일 기준값 78.34 대비 상대 등락률, 미국 거래 중인 현재값이며 확정 일간 종가 아님",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?range=1d&interval=5m&events=history&includePrePost=false"
+    },
+    {
+      "name": "비트코인",
+      "value": "$45,144.84",
+      "change_pct": "+2.15%",
+      "note": "2026-12-17 17:37:21 KST 조회, Yahoo Finance 24시간 비교값, 한국장 마감 시각에도 거래 중인 현재값이며 확정 일간 종가 아님",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/BTC-USD?range=1d&interval=5m&events=history&includePrePost=false"
+    },
+    {
+      "name": "이더리움",
+      "value": "$1,407.42",
+      "change_pct": "+2.17%",
+      "note": "2026-12-17 17:37:19 KST 조회, Yahoo Finance 24시간 비교값, 한국장 마감 시각에도 거래 중인 현재값이며 확정 일간 종가 아님",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ETH-USD?range=1d&interval=5m&events=history&includePrePost=false"
+    },
+    {
+      "name": "미 10년물",
+      "value": "4.895%",
+      "change_pct": "+5.6bp",
+      "note": "한국장 마감 시각 최신 미국 거래일인 2026-12-16 미국장 종가 4.895%, 전일 종가 2026-12-15의 4.839%보다 5.6bp 상승",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?range=1d&interval=5m&events=history&includePrePost=false"
+    }
+  ],
+  "macro": {
+    "rates_fx_commodities": "서울 외환시장 원/달러는 1,344.8원으로 전장보다 5.2원 올랐다. 17:27 KST 조회 기준 달러인덱스는 106.438, 금은 3,690.30달러, WTI는 79.89달러다. 17:37 KST 조회 기준 비트코인은 45,144.84달러, 이더리움은 1,407.42달러다. 미 10년물은 최신 미국 거래일인 12월 16일 종가 4.895%로 전일 종가보다 5.6bp 올랐다. 달러인덱스, 금, WTI, 비트코인과 이더리움은 한국장 마감 시각에 거래 중인 현재값이며 확정 일간 종가가 아니다.",
+    "notes": "KRX 정규장 현물시장 기준 코스피는 외국인 4,712.0억원 순매도, 기관 8,366.7억원 순매수, 개인 3,872.9억원 순매도였다. 코스닥은 외국인 308.6억원과 기관 888.6억원 순매수, 개인 1,305.1억원 순매도였다. 코스피 반등은 기관 매수와 반도체 강세가 이끌었지만 외국인 매도는 이어졌다."
+  },
+  "top_themes": [
+    {
+      "theme": "메모리 사이클",
+      "summary": "미국 반도체주 강세와 대중국 반도체 수출 규제 완화 기대가 삼성전자 2.87% 상승과 SK하이닉스 4.08% 상승으로 이어졌다. 다만 마이크론 실적 발표를 앞둔 경계감이 장중 고점 대비 상승폭을 제한했다.",
+      "source_url": "https://stock.mk.co.kr/news/view/1219359"
+    },
+    {
+      "theme": "AI 데이터센터 전력",
+      "summary": "AI 투자 기대가 이어지며 HD현대일렉트릭 4.16%, 효성중공업 2.91%, LS ELECTRIC 2.79% 등 전력기기 관련주가 강세를 보였다. 반도체와 전력기기가 함께 오르며 AI 밸류체인 전반으로 매수세가 확산됐다.",
+      "source_url": "https://stock.mk.co.kr/news/view/1219359"
+    },
+    {
+      "theme": "환율과 외국인 수급",
+      "summary": "KRX 정규장 현물 기준 외국인은 코스피에서 4,712.0억원을 순매도했지만 코스닥에서는 308.6억원을 순매수했다. 원달러는 1,344.8원으로 전장보다 5.2원 올라 지수 반등에도 외국인 수급과 환율 부담이 남았다.",
+      "source_url": "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd?bld=dbms%2FMDC_OUT%2FSTAT%2Fstandard%2FMDCSTAT02202_OUT&locale=ko_KR&inqTpCd=1&trdVolVal=2&askBid=3&strtDd=20261217&endDd=20261217&etf=1&etn=1&elw=1&mktId=STK",
+      "source_urls": [
+        "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd?bld=dbms%2FMDC_OUT%2FSTAT%2Fstandard%2FMDCSTAT02202_OUT&locale=ko_KR&inqTpCd=1&trdVolVal=2&askBid=3&strtDd=20261217&endDd=20261217&etf=1&etn=1&elw=1&mktId=STK",
+        "https://data.krx.co.kr/comm/bldAttendant/getJsonData.cmd?bld=dbms%2FMDC_OUT%2FSTAT%2Fstandard%2FMDCSTAT02202_OUT&locale=ko_KR&inqTpCd=1&trdVolVal=2&askBid=3&strtDd=20261217&endDd=20261217&etf=1&etn=1&elw=1&mktId=KSQ",
+        "https://stock.mk.co.kr/news/view/1219359"
+      ]
+    }
+  ],
+  "watchlist": [
+    {
+      "ticker": "005930",
+      "name": "삼성전자",
+      "market": "KR",
+      "news": "정규장 등락률 +2.87%. 미국 반도체주 강세와 대중국 반도체 수출 규제 완화 기대가 반도체 대형주 매수로 이어졌고, 마이크론 실적을 앞둔 경계감으로 장중 상승폭은 줄었다.",
+      "source_url": "https://stock.mk.co.kr/news/view/1219361"
+    },
+    {
+      "ticker": "000660",
+      "name": "SK하이닉스",
+      "market": "KR",
+      "news": "정규장 등락률 +4.08%. 미국 반도체주 강세와 대중국 반도체 수출 규제 완화 기대가 메모리주 매수로 이어졌지만, 마이크론 실적 발표를 앞둔 경계감으로 상승폭은 장중 고점보다 줄었다.",
+      "source_url": "https://stock.mk.co.kr/news/view/1219361"
+    },
+    {
+      "ticker": "373220",
+      "name": "LG에너지솔루션",
+      "market": "KR",
+      "news": "정규장 등락률 -0.28%. 코스피가 2.26% 반등한 날에도 배터리 대형주가 상대적으로 약해 358,500원에 마감했다.",
+      "source_url": "https://stock.mk.co.kr/price/foreigner/KR7373220003"
+    },
+    {
+      "ticker": "005380",
+      "name": "현대차",
+      "market": "KR",
+      "news": "정규장 등락률 -0.38%. 운수장비 업종이 -0.60%로 약세를 보인 가운데 265,000원에 마감했다.",
+      "source_url": "https://stock.mk.co.kr/price/foreigner/KR7005380001"
+    }
+  ],
+  "us": {},
+  "disclaimer": "⚠️ 본 브리핑은 공개된 뉴스와 시장 데이터를 정리한 정보 제공용 자료이며, 투자 권유나 특정 종목 매수, 매도 추천이 아닙니다. 모든 투자 판단과 책임은 본인에게 있습니다."
+}
